@@ -42,8 +42,6 @@ Inputs:
 | `cache-key`               | string         | no (defaults to url) | An explicit key for a cache entry.                                                                 |
 | `enable-cross-os-archive` | boolean        | no (default `false`) | See `enableCrossOsArchive` input in [actions/cache](https://github.com/marketplace/actions/cache). |
 
-- If `cache-key` is empty, then the `url` input will be used as the cache key instead.
-
 Outputs:
 
 - `destination` is the path of the downloaded file. This is literally just the same as the
